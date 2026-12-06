@@ -34,7 +34,7 @@ Returns a JSON string:
 
 ```json
 {"ok": true, "sessionId": "session-…", "chars": 42, "from": "sender-session-name"}
-{"ok": false, "error": "收发会话不可为同一会话"}
+{"ok": false, "error": "sender and receiver sessions must be different"}
 ```
 
 - Target session must be open (agent alive). Closed sessions return `ok: false` — no auto-resume.

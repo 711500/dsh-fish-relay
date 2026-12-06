@@ -19,11 +19,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sj244/dsh-fish-relay.git"
+    "url": "git+https://github.com/711500/dsh-fish-relay.git"
   },
-  "homepage": "https://github.com/sj244/dsh-fish-relay#readme",
+  "homepage": "https://github.com/711500/dsh-fish-relay#readme",
   "bugs": {
-    "url": "https://github.com/sj244/dsh-fish-relay/issues"
+    "url": "https://github.com/711500/dsh-fish-relay/issues"
   },
   "exports": {
     ".": "./index.js",
