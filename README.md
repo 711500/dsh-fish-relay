@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35932639/README.md)
 # fish-relay
 
 > Relay messages between DSH sessions — any open session can send to any other open session.
@@ -50,4 +49,5 @@ Returns a JSON string:
 ## License
 
 MIT
+
 [LICENSE](https://github.com/711500/dsh-fish-relay/blob/main/LICENSE)
