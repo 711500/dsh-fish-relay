@@ -1,7 +1,0 @@
-{
-  "meta": {
-    "title": "Fish Relay",
-    "description": "Relay messages between DSH sessions. Any open session can send to any other open session — the message prefix automatically shows the sender's session name.",
-    "detail": "docs/DETAIL.md"
-  }
-}

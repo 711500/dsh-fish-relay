@@ -1,6 +1,0 @@
-- insert:
-    - id: fish-relay
-      name: fish-relay
-      config:
-        # 默认收件会话 id；调用 fish_relay 时不填 sessionId 就投递到这里。
-        receiverSessionId: 'session-60f404e2-1ca6-4d01-ae0c-2c07dc30024b'

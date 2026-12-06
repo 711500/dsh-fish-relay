@@ -1,1 +1,0 @@
-![Fish Relay 截图](preview.svg)
