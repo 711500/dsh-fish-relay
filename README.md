@@ -1,5 +1,4 @@
-
-[README.md](https://github.com/user-attachments/files/35932601/README.md)
+[README.md](https://github.com/user-attachments/files/35932639/README.md)
 # fish-relay
 
 > Relay messages between DSH sessions — any open session can send to any other open session.
@@ -51,8 +50,3 @@ Returns a JSON string:
 ## License
 
 MIT
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
