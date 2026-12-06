@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fish Relay",
+    "description": "在不同 DSH 会话之间投递消息。任何开着的会话都能给其他开着的会话发消息——消息前缀自动显示发件会话名称。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
