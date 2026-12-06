@@ -1,0 +1,54 @@
+{
+  "name": "fish-relay",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Relay messages between DSH sessions — any open session can send to any other open session.",
+  "license": "MIT",
+  "author": "sj244",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "relay",
+    "session",
+    "messaging",
+    "inter-session"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sj244/dsh-fish-relay.git"
+  },
+  "homepage": "https://github.com/sj244/dsh-fish-relay#readme",
+  "bugs": {
+    "url": "https://github.com/sj244/dsh-fish-relay/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
+  }
+}
