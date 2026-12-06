@@ -50,4 +50,4 @@ Returns a JSON string:
 ## License
 
 MIT
-[LICENSE](https://github.com/user-attachments/files/35932639/LICENSE)
+[LICENSE](https://github.com/711500/dsh-fish-relay/blob/main/LICENSE)
